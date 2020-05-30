@@ -12,8 +12,8 @@ A library which provides a more feature rich script engine. Includes things like
 
 ## ESsesCmd
 
-Commandline client for ESseslib
+Commandline client for ESsesLib
 
 ## Green Copper
 
-An application platform which adds server utils to esseslib
+An application platform which adds server utils to ESsesLib
